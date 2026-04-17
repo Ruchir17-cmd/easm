@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ruchir Agarwal | ASM Security</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
 :root{--bg:#020617;--card:#0f172a;--muted:#94a3b8;--text:#e2e8f0;--accent:#3b82f6;--accent2:#22c55e}
 *{box-sizing:border-box}
@@ -23,20 +22,7 @@ h1{font-size:50px}
 .terminal{background:#000;padding:20px;border-radius:10px;margin-top:20px;font-family:monospace}
 .terminal span{color:#22c55e}
 
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--card);padding:20px;border-radius:12px;border:1px solid rgba(148,163,184,.1)}
-.card:hover{border-color:var(--accent)}
-
-.flow{display:flex;gap:10px}
-.flow div{flex:1;background:var(--card);padding:15px;text-align:center;border-radius:10px}
-
-canvas{background:var(--card);padding:10px;border-radius:10px}
-
-form input,form textarea{width:100%;padding:10px;margin:8px 0;background:#020617;border:1px solid #334155;color:white;border-radius:6px}
-
 footer{text-align:center;padding:30px;color:var(--muted)}
-
-@media(max-width:900px){.grid{grid-template-columns:1fr}.flow{flex-direction:column}}
 </style>
 </head>
 <body>
@@ -45,9 +31,7 @@ footer{text-align:center;padding:30px;color:var(--muted)}
 <div class="container nav">
 <div><b>RuchirSec</b></div>
 <nav>
-<a href="#services">Services</a>
-<a href="#dashboard">Dashboard</a>
-<a href="#contact" class="btn">Get Audit</a>
+<a href="#contact" class="btn">Contact</a>
 </nav>
 </div>
 </header>
@@ -65,64 +49,17 @@ footer{text-align:center;padding:30px;color:var(--muted)}
 </div>
 </section>
 
-<section id="dashboard">
-<h2>Live Risk Simulation</h2>
-<canvas id="riskChart"></canvas>
-</section>
-
-<section>
-<h2>How I Work</h2>
-<div class="flow">
-<div>Discover</div>
-<div>Analyze</div>
-<div>Monitor</div>
-<div>Secure</div>
-</div>
-</section>
-
-<section id="services">
-<h2>Services</h2>
-<div class="grid">
-<div class="card"><h3>Attack Surface Monitoring</h3></div>
-<div class="card"><h3>Blue Team Setup</h3></div>
-<div class="card"><h3>Red Team Simulation</h3></div>
-</div>
-</section>
-
-<section>
-<h2>Sample Report</h2>
-<div class="card">
-<p>Finding: Broken Authentication → Account Takeover</p>
-<p>Impact: Full database exposure</p>
-<p>Severity: Critical</p>
-</div>
-</section>
-
 <section id="contact">
-<h2>Get Free Security Assessment</h2>
-<div class="card">
-<form onsubmit="sendMail(event)">
-<input type="text" placeholder="Company Name" required>
-<input type="text" placeholder="Website URL" required>
-<textarea placeholder="Describe your setup"></textarea>
-<button class="btn">Submit</button>
-</form>
+<h2>Contact</h2>
+<div class="terminal">
+<p><span>> email</span><br>contact@ruchirsec.com</p>
+<p><span>> response_time</span><br>&lt; 24 hours</p>
 </div>
 </section>
 
 </div>
 
 <footer>© 2026 Ruchir Agarwal</footer>
-
-<script>
-const ctx=document.getElementById('riskChart');
-new Chart(ctx,{type:'bar',data:{labels:['Endpoints','APIs','Ports','Vulns'],datasets:[{label:'Risk Level',data:[8,6,7,9]}]}});
-
-function sendMail(e){
-e.preventDefault();
-alert('Request submitted!');
-}
-</script>
 
 </body>
 </html>
